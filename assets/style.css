@@ -33,7 +33,7 @@ h1,h2,h3,h4{font-family:var(--head);line-height:1.35;margin:0}
 .topbar .wrap{display:flex;align-items:center;gap:12px;min-height:64px}
 .brandmark{width:38px;height:38px;border-radius:50%;border:1px solid rgba(168,131,47,.5);object-fit:cover;flex:0 0 auto}
 .brandtext{display:flex;flex-direction:column;line-height:1.25}
-.brandtext b{font-family:var(--head);font-weight:700;font-size:16px;letter-spacing:.2px}
+.brandtext b{font-family:var(--head);font-weight:700;font-size:16px;letter-spacing:.2px;white-space:nowrap}
 .brandtext span{font-size:11.5px;color:var(--muted)}
 .topnav{margin-inline-start:auto;display:flex;gap:6px;flex-wrap:wrap}
 .topnav a{font-size:13.5px;color:var(--ink2);padding:7px 11px;border-radius:10px}
@@ -53,6 +53,11 @@ h1,h2,h3,h4{font-family:var(--head);line-height:1.35;margin:0}
 .kicker::before{content:"";width:26px;height:1px;background:var(--gold-l);display:inline-block}
 .hero h1{margin:0 0 6px}
 .hero h1 img{width:clamp(210px,34vw,330px);height:auto;filter:drop-shadow(0 6px 18px rgba(0,0,0,.35))}
+.hero h1.pname{font-family:var(--head);font-weight:800;font-size:clamp(34px,5.6vw,58px);line-height:1.15;color:#F7F2E4;letter-spacing:-.4px;
+  text-shadow:0 8px 26px rgba(0,0,0,.35)}
+.hero-side .sig{width:clamp(118px,14vw,160px);height:auto;opacity:.94;filter:drop-shadow(0 4px 12px rgba(0,0,0,.4))}
+.credit .pname2{font-family:var(--head);font-weight:800;font-size:clamp(19px,2.6vw,25px);color:#F7F2E4;line-height:1.3}
+.credit .psub{font-size:12.5px;color:rgba(233,228,214,.74);margin:0 0 12px}
 .hero .lead{margin:12px 0 0;font-size:clamp(15px,1.6vw,18px);color:#E6E1D2;max-width:34rem}
 .hero .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
 .btn{display:inline-flex;align-items:center;gap:8px;border-radius:14px;padding:12px 20px;font-family:var(--head);
@@ -196,6 +201,8 @@ body.theme-pdf .foot{background:linear-gradient(160deg,#241E4A,#141026)}
   .band{grid-template-columns:1fr}
   .topbar .wrap{min-height:58px}
   .brandtext span{display:none}
+  .brandtext b{font-size:15px}
+  .hero h1.pname{font-size:clamp(30px,8.4vw,40px)}
   .hero-inner{padding:22px 18px}
   .hero h1 img{width:200px}
   .medallion{width:104px}
