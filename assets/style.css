@@ -207,7 +207,7 @@ body.theme-pdf .foot{background:linear-gradient(160deg,#241E4A,#141026)}
   .hero h1 img{width:200px}
   .medallion{width:104px}
   .hero-side .sig{display:none}
-  .hero-side small{font-size:10px;white-space:nowrap}
+  .hero-side small{display:none}
   .foot nav a{font-size:12px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
