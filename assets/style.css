@@ -32,8 +32,8 @@ h1,h2,h3,h4{font-family:var(--head);line-height:1.35;margin:0}
 .topbar{position:sticky;top:0;z-index:20;background:rgba(246,243,234,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .topbar .wrap{display:flex;align-items:center;gap:12px;min-height:64px}
 .brandmark{width:38px;height:38px;border-radius:50%;border:1px solid rgba(168,131,47,.5);object-fit:cover;flex:0 0 auto}
-.brandtext{display:flex;flex-direction:column;line-height:1.25}
-.brandtext b{font-family:var(--head);font-weight:700;font-size:16px;letter-spacing:.2px;white-space:nowrap}
+.brandtext{display:flex;flex-direction:column;line-height:1.4}
+.brandtext b{font-family:var(--head);font-weight:700;font-size:16px;letter-spacing:.2px;white-space:nowrap;line-height:1.55;padding-block:1px}
 .brandtext span{font-size:11.5px;color:var(--muted)}
 .topnav{margin-inline-start:auto;display:flex;gap:6px;flex-wrap:wrap}
 .topnav a{font-size:13.5px;color:var(--ink2);padding:7px 11px;border-radius:10px}
@@ -206,6 +206,8 @@ body.theme-pdf .foot{background:linear-gradient(160deg,#241E4A,#141026)}
   .hero-inner{padding:22px 18px}
   .hero h1 img{width:200px}
   .medallion{width:104px}
+  .hero-side .sig{display:none}
+  .hero-side small{font-size:10px;white-space:nowrap}
   .foot nav a{font-size:12px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
