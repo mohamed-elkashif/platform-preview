@@ -22,10 +22,12 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opa
   background:
     radial-gradient(1100px 520px at 100% -8%,rgba(168,131,47,.10),transparent 60%),
     radial-gradient(900px 460px at -10% 4%,rgba(46,107,67,.09),transparent 60%);}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.055;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'><g fill='none' stroke='%231E3A1B' stroke-width='1'><path d='M80 8 112 40 80 72 48 40Z'/><path d='M80 88 112 120 80 152 48 120Z'/><path d='M8 80 40 48 72 80 40 112Z'/><path d='M88 80 120 48 152 80 120 112Z'/><circle cx='80' cy='80' r='11'/><circle cx='0' cy='0' r='11'/><circle cx='160' cy='0' r='11'/><circle cx='0' cy='160' r='11'/><circle cx='160' cy='160' r='11'/></g></svg>");
+  background-size:160px 160px;background-position:center}
 img{max-width:100%;display:block}
-a{color:var(--accent-ink);text-decoration:none}
 h1,h2,h3,h4{font-family:var(--head);line-height:1.35;margin:0}
-.wrap{max-width:1080px;margin:0 auto;padding:0 18px;position:relative;z-index:1}
+a{color:var(--accent-ink);text-decoration:none}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 /* ---------- top bar ---------- */
@@ -87,10 +89,13 @@ section{margin:clamp(38px,6vw,64px) 0 0}
 
 /* ---------- cards ---------- */
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.card{position:relative;display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);
-  border-radius:var(--radius);padding:20px 18px 16px;box-shadow:var(--shadow);overflow:hidden;
-  transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px;position:relative;z-index:1}
 .card::before{content:"";position:absolute;inset-inline:0;top:0;height:3px;background:linear-gradient(90deg,var(--c,#2E6B43),transparent 88%)}
+.card{position:relative;display:flex;flex-direction:column;background:var(--surface);
+  background:linear-gradient(178deg,var(--c-tint,#FCFBF5) 0%,var(--surface) 68%);
+  border:1px solid var(--line);border-radius:var(--radius);padding:20px 18px 16px;
+  box-shadow:var(--shadow);overflow:hidden;
+  transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease}
 .card:hover{transform:translateY(-3px);border-color:rgba(168,131,47,.42);box-shadow:0 22px 44px -28px rgba(27,42,26,.55)}
 .card .ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;margin-bottom:14px;
   background:var(--c-soft,#E7F0E4);color:var(--c,#2E6B43);border:1px solid rgba(27,42,26,.06)}
