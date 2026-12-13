@@ -199,9 +199,12 @@ body.theme-pdf .foot{background:linear-gradient(160deg,#241E4A,#141026)}
   .grid{grid-template-columns:1fr}
   .stats{grid-template-columns:1fr}
   .band{grid-template-columns:1fr}
-  .topbar .wrap{min-height:58px}
+  .topbar .wrap{min-height:58px;flex-wrap:nowrap;gap:8px}
+  .brandmark{width:32px;height:32px}
+  .topnav{flex-wrap:nowrap;gap:0;margin-inline-start:auto}
+  .topnav a{font-size:11.5px;padding:6px 5px;white-space:nowrap}
   .brandtext span{display:none}
-  .brandtext b{font-size:15px}
+  .brandtext b{font-size:14px}
   .hero h1.pname{font-size:clamp(30px,8.4vw,40px)}
   .hero-inner{padding:22px 18px}
   .hero h1 img{width:200px}
