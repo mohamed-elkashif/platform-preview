@@ -34,6 +34,7 @@ a{color:var(--accent-ink);text-decoration:none}
 .topbar{position:sticky;top:0;z-index:20;background:rgba(246,243,234,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .topbar .wrap{display:flex;align-items:center;gap:12px;min-height:64px}
 .brandmark{width:38px;height:38px;border-radius:50%;border:1px solid rgba(168,131,47,.5);object-fit:cover;flex:0 0 auto}
+.brandmark.wm{width:auto;height:36px;border-radius:0;border:0;background:none;object-fit:contain}
 .brandtext{display:flex;flex-direction:column;line-height:1.4}
 .brandtext b{font-family:var(--head);font-weight:700;font-size:16px;letter-spacing:.2px;white-space:nowrap;line-height:1.55;padding-block:1px}
 .brandtext span{font-size:11.5px;color:var(--muted)}
@@ -206,6 +207,7 @@ body.theme-pdf .foot{background:linear-gradient(160deg,#241E4A,#141026)}
   .band{grid-template-columns:1fr}
   .topbar .wrap{min-height:58px;flex-wrap:nowrap;gap:8px}
   .brandmark{width:32px;height:32px}
+  .brandmark.wm{width:auto;height:28px}
   .topnav{flex-wrap:nowrap;gap:0;margin-inline-start:auto}
   .topnav a{font-size:11.5px;padding:6px 5px;white-space:nowrap}
   .brandtext span{display:none}
