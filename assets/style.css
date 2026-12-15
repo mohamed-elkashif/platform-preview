@@ -151,8 +151,8 @@ footer{margin:56px 0 0;padding:0 0 40px;position:relative}
 .phero{margin:22px 0 0;border-radius:26px;padding:clamp(22px,4vw,40px);
   background:linear-gradient(150deg,var(--accent-soft),#FDFCF7 62%);
   border:1px solid rgba(27,42,26,.10);box-shadow:var(--shadow);position:relative;overflow:hidden}
-.phero::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.07;
-  background-image:url("https://mohamed-elkashif.github.io/assets/identity/zellige-fill.svg");background-size:200px 200px}
+.phero::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.05;
+  background-image:url("https://mohamed-elkashif.github.io/assets/identity/zellige-fill.svg");background-size:118px 118px}
 .phero::after{content:"";position:absolute;inset-inline-end:-30px;top:-30px;width:220px;height:220px;border-radius:50%;
   background:radial-gradient(circle,var(--accent),transparent 70%);opacity:.10}
 .phero .pico{width:64px;height:64px;border-radius:18px;display:grid;place-items:center;background:#fff;
